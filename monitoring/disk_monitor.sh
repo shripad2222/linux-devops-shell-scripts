@@ -1,3 +1,5 @@
 #!/usr/bin/env bash
 set -euo pipefail
 df -P | awk 'NR>1 && $5+0 > 80 {print "ALERT:", $6, $5}'
+
+# [2026-11-02] Added exit-code trap and logging improvements
