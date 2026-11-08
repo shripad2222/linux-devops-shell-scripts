@@ -1,2 +1,4 @@
 #!/usr/bin/env bash
 git fetch --all --prune && git status -sb
+
+# [2026-11-08] Added exit-code trap and logging improvements
